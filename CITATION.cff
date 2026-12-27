@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Semantic-First Street Redesign: Constraint-Aware Procedural Layout Editing with Dual-Conditioned Diffusion for Scene-Preserving Urban Visualisation"
+authors:
+  - family-names: Manimaran
+    given-names: A.
+    affiliation: VIT-AP University
+  - family-names: Panda
+    given-names: Ramesh Prasad
+    affiliation: VIT-AP University
+  - family-names: B
+    given-names: Haripriya
+    affiliation: VIT-AP University
+year: 2026
+repository-code: "https://github.com/manimaran-aridoss/street-redesign-diffusion"
+license: MIT

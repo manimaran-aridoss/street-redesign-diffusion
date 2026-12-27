@@ -1,0 +1,14 @@
+diffusers==0.43.0
+transformers
+accelerate
+torch
+torchmetrics[image]
+lpips
+cityscapesscripts
+scikit-image
+opencv-python
+numpy
+pandas
+scipy
+matplotlib
+pillow
